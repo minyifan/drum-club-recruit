@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>打击乐社招新主页</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin: 50px 0;
+        }
+        .nav {
+            text-align: center;
+            margin: 40px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+        .nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #3498db;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .nav a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        .section {
+            margin: 60px 0;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .section h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        .btn-top {
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+        .btn-top:hover {
+            background: #2980b9;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table td, table th {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        table th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .form-table input, .form-table select, .form-table textarea {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .form-table textarea {
+            resize: vertical;
+        }
+        .submit-btn {
+            padding: 10px 24px;
+            background: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .reset-btn {
+            padding: 10px 24px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-left: 20px;
+        }
+        .media-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .club-img {
+            max-width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+        .video-container {
+            margin: 30px 0;
+        }
+        .bgm-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            padding: 8px 16px;
+            background: #f39c12;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- 背景音乐播放按钮 -->
+    <audio id="clubBgm" src="drum_bgm.mp3"></audio>
+    <button class="bgm-btn" onclick="document.getElementById('clubBgm').play()">播放社团主题曲</button>
+
+    <h1>校园打击乐社招新啦！</h1>
+
+    <!-- 锚点导航 -->
+    <div class="nav">
+        <a href="#intro">社团简介</a>
+        <a href="#activity">活动安排</a>
+        <a href="#show">风采展示</a>
+        <a href="#story">社员故事</a>
+        <a href="#apply">在线报名</a>
+    </div>
+
+    <!-- 社团简介 -->
+    <div id="intro" class="section">
+        <h2>社团简介</h2>
+        <p>
+            校园打击乐社成立于2018年，是由校音乐系学生发起、全校音乐爱好者共同参与的文艺类社团。社团以“以鼓为媒，传递节奏活力，让校园充满热血韵律”为宗旨，致力于推广打击乐文化，为不同基础的同学提供学习、交流和展示的平台。
+        </p>
+        <p>
+            社团现有成员86人，覆盖大一至研究生各年级，分为“基础组”“进阶组”“演出组”三个梯队。基础组针对零基础社员，从握鼓棒姿势、基础节拍教起；进阶组侧重节奏编排和乐器配合；演出组则负责校园大型活动的表演任务。每周固定开展2次基础训练、1次乐理课程，每月举办1次“节奏分享会”，邀请校外专业打击乐老师进行指导。
+        </p>
+        <p>
+            社团配备架子鼓、非洲鼓、铃鼓、沙锤等专业乐器，免费向社员开放使用。成立以来，累计培养打击乐爱好者300余人，先后参与校园文化节、迎新晚会、跨校交流演出等活动50余场，2024年凭借《鼓点飞扬》串烧表演获“校园最佳文艺社团”称号。无论你是否有基础，只要热爱节奏与音乐，都能在这里找到属于自己的舞台！
+        </p>
+        <button class="btn-top" onclick="window.scrollTo(0,0)">返回顶部</button>
+    </div>
+
+    <!-- 活动安排 -->
+    <div id="activity" class="section">
+        <h2>本学期活动安排</h2>
+        <table>
+            <tr>
+                <td colspan="4"><strong>打击乐社2025年春季学期活动安排表</strong></td>
+            </tr>
+            <tr>
+                <th>活动名称</th>
+                <th>时间</th>
+                <th>地点</th>
+                <th>参与对象</th>
+            </tr>
+            <tr>
+                <td>新成员见面会</td>
+                <td>3月10日 19:00-21:00</td>
+                <td rowspan="2">大学生活动中心302室</td>
+                <td>全体新社员</td>
+            </tr>
+            <tr>
+                <td>打击乐基础教学公开课</td>
+                <td>3月17日 19:00-22:00</td>
+                <td>新社员+全校感兴趣同学</td>
+            </tr>
+            <tr>
+                <td>“节奏初体验”校园快闪</td>
+                <td>4月5日 12:00-13:30</td>
+                <td>食堂广场</td>
+                <td>全体社员</td>
+            </tr>
+            <tr>
+                <td>乐理进阶课（节奏编排）</td>
+                <td>4月20日 19:00-21:00</td>
+                <td>音乐楼201教室</td>
+                <td>进阶组、演出组</td>
+            </tr>
+            <tr>
+                <td>校园文化节演出彩排</td>
+                <td>5月15日-20日 18:30-21:30</td>
+                <td>大礼堂</td>
+                <td>演出组+指导老师</td>
+            </tr>
+        </table>
+        <p>
+            所有活动均免费开放，新社员可优先参与基础教学课程。活动旨在通过“理论+实践”“个体+协作”的模式，帮助社员快速提升技能，同时增强团队凝聚力。校园文化节演出将作为学期成果展示，优秀社员有机会获得校级“文艺活动积极分子”证书。
+        </p>
+        <button class="btn-top" onclick="window.scrollTo(0,0)">返回顶部</button>
+    </div>
+
+    <!-- 风采展示 -->
+    <div id="show" class="section">
+        <h2>风采展示</h2>
+        <p>
+            2024年校园文化节上，社团演出的《青春节奏》打击乐串烧成为全场焦点——从激昂的架子鼓独奏到轻快的非洲鼓合奏，再到全员参与的铃鼓齐鸣，多变的节奏搭配灯光效果，引发全场观众跟拍互动，最终斩获“最佳现场奖”。这也是社团连续三年获此荣誉。
+        </p>
+        <p>
+            同年12月，社团受邀参与邻校“音乐交流周”活动，与5所高校的打击乐社团同台竞技。我社带来的《传统与现代的碰撞》节目，将中国鼓的厚重与流行打击乐的活力结合，获得评委“最具创意表演”评价。此外，社团还定期开展“社区公益演出”，走进周边小学教孩子们体验打击乐，践行“音乐传递温暖”的理念。
+        </p>
+        
+        <!-- 图片点击跳转（已修改为drum_club.png） -->
+        <div class="media-container">
+            <a href="club_intro.html" target="_self">
+                <img src="drum_club.png" class="club-img" alt="打击乐社日常训练">
+            </a>
+            <p>点击图片查看活动详情</p>
+        </div>
+
+        <!-- 视频展示 -->
+        <div class="video-container">
+            <h3>社团活动视频片段</h3>
+            <embed src="drum_video.mp4" width="80%" height="400" type="video/mp4">
+            <p>视频为2025年2月日常训练片段（含特效处理）</p>
+        </div>
+
+        <button class="btn-top" onclick="window.scrollTo(0,0)">返回顶部</button>
+    </div>
+
+    <!-- 社员故事 -->
+    <div id="story" class="section">
+        <h2>社员故事</h2>
+        <p>
+            我是2024级计算机系的王小明，加入打击乐社前，我对音乐的认知仅限于手机里的流行歌。2024年9月的迎新展上，社团的非洲鼓表演让我停下了脚步——5名社员围坐成圈，简单的鼓点在协作中变成了充满生命力的旋律，观众的掌声让我萌生了“试试看”的想法。
+        </p>
+        <p>
+            第一次训练时，我连鼓棒都握不稳，打出的节奏杂乱无章，看着旁边同学流畅的演奏，我尴尬得想找个地缝钻进去。社长似乎看出了我的窘迫，主动过来教我：“打击乐的核心是‘感受’，不是‘完美’。你试试跟着心跳的节奏打——咚、哒、咚、哒……”那天，我在社长的指导下，终于打出了第一组完整的节拍。
+        </p>
+        <p>
+            从那以后，我每天晚自习后都会去社团活动室练15分钟。从基础节拍到简单旋律，从非洲鼓到架子鼓，两个月后，我居然能跟上大家的合奏了。12月的圣诞晚会上，我作为基础组代表，和其他4名社员表演了《Jingle Bells》改编版。当鼓点响起，台下同学跟着节奏拍手时，我突然明白了社团墙上“以鼓为媒，传递热情”的含义。
+        </p>
+        <p>
+            现在我已经是基础组的“小助教”，帮新社员纠正姿势时，总会想起当初社长对我的耐心。打击乐社给我的不只是一项技能，更是一群志同道合的朋友，一种“坚持就有收获”的信念。如果你也想体验这种快乐，别担心零基础——这里永远有属于你的位置。
+        </p>
+        <button class="btn-top" onclick="window.scrollTo(0,0)">返回顶部</button>
+    </div>
+
+    <!-- 在线报名 -->
+    <div id="apply" class="section">
+        <h2>在线报名表</h2>
+        <form action="" method="get">
+            <table class="form-table">
+                <tr>
+                    <td width="20%"><strong>姓名</strong></td>
+                    <td><input type="text" name="name" required placeholder="请输入姓名"></td>
+                </tr>
+                <tr>
+                    <td><strong>性别</strong></td>
+                    <td>
+                        <input type="radio" name="gender" value="男" required id="male">
+                        <label for="male">男</label>
+                        <input type="radio" name="gender" value="女" id="female" style="margin-left: 20px;">
+                        <label for="female">女</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>出生日期</strong></td>
+                    <td>
+                        <input type="text" name="birthYear" required placeholder="年（如2005）">
+                        <input type="text" name="birthMonth" required placeholder="月（如9）" style="margin: 0 10px;">
+                        <input type="text" name="birthDay" required placeholder="日（如15）">
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>手机</strong></td>
+                    <td><input type="text" name="phone" required placeholder="请输入手机号"></td>
+                </tr>
+                <tr>
+                    <td><strong>邮箱</strong></td>
+                    <td><input type="text" name="email" required placeholder="请输入邮箱"></td>
+                </tr>
+                <tr>
+                    <td><strong>是否有基础</strong></td>
+                    <td>
+                        <input type="radio" name="base" value="有" required id="hasBase">
+                        <label for="hasBase">有</label>
+                        <input type="radio" name="base" value="无" id="noBase" style="margin-left: 20px;">
+                        <label for="noBase">无</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>兴趣方向</strong></td>
+                    <td>
+                        <input type="checkbox" name="interest" value="架子鼓" id="drum1">
+                        <label for="drum1">架子鼓</label>
+                        <input type="checkbox" name="interest" value="非洲鼓" id="drum2" style="margin-left: 20px;">
+                        <label for="drum2">非洲鼓</label>
+                        <input type="checkbox" name="interest" value="传统打击乐" id="drum3" style="margin-left: 20px;">
+                        <label for="drum3">传统打击乐</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>年级</strong></td>
+                    <td>
+                        <select name="grade" required>
+                            <option value="">请选择年级</option>
+                            <option value="大一">大一</option>
+                            <option value="大二">大二</option>
+                            <option value="大三">大三</option>
+                            <option value="大四">大四</option>
+                            <option value="研究生">研究生</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>自我介绍</strong></td>
+                    <td>
+                        <textarea name="intro" rows="5" cols="50" required placeholder="请介绍自己及加入理由"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>服从活动安排？</strong></td>
+                    <td>
+                        <input type="radio" name="obey" value="是" required id="yes">
+                        <label for="yes">是</label>
+                        <input type="radio" name="obey" value="否" id="no" style="margin-left: 20px;">
+                        <label for="no">否</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="提交报名" class="submit-btn">
+                        <input type="reset" value="重置" class="reset-btn">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <button class="btn-top" onclick="window.scrollTo(0,0)">返回顶部</button>
+    </div>
+</body>
+</html>
